@@ -42,7 +42,7 @@ gameList
     window.EJS_gameName = game.id;
     window.EJS_gameID = stableGameId(game.id);
     window.EJS_core = system.core;
-    window.EJS_pathtodata = 'https://cdn.emulatorjs.org/stable/data/';
+    window.EJS_pathtodata = new URL('emulator/data/', base).href;
     window.EJS_color = '#c4ef63';
     window.EJS_startOnLoaded = true;
     window.EJS_fixedSaveInterval = 15000;
