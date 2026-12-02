@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10120f" />
+    <title>Playing — Romio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="player.css" />
+    <link rel="stylesheet" href="theme.css" />
+    <script src="roms-data.js" defer></script>
+    <script src="player.js" defer></script>
+  </head>
+  <body class="player-page">
+    <div class="player-shell">
+      <header class="topbar player-topbar">
+        <a class="brand" href="./"><span class="brand-mark">R</span><span>romio<span class="brand-dot">.</span></span></a>
+        <a class="back-link" href="./">← <span>BACK TO LIBRARY</span></a>
+      </header>
+      <main class="player-main">
+        <div class="player-heading"><div><p class="eyebrow" id="game-system">LOADING GAME</p><h1 id="game-title">Getting your game ready…</h1></div><span class="play-status"><i></i> IN YOUR BROWSER</span></div>
+        <div class="screen-frame"><div id="emulator"><div class="boot-message"><span class="boot-mark">R</span><p>Warming up the console<span class="loading-dots">…</span></p></div></div></div>
+        <section class="control-guide" aria-label="Game controls">
+          <div class="control-group"><span class="control-label">KEYBOARD</span><span><kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd> Move</span><span><kbd>Z</kbd> / <kbd>X</kbd> B / A</span><span><kbd>ENTER</kbd> Start <kbd>SHIFT</kbd> Select</span></div>
+          <div class="control-group n64-key-guide" hidden><span class="control-label">N64</span><span><kbd>I</kbd><kbd>J</kbd><kbd>K</kbd><kbd>L</kbd> C buttons</span><span><kbd>Q</kbd> / <kbd>E</kbd> L / R</span></div>
+          <div class="control-group"><span class="control-label">TOUCH</span><span>On-screen controls are available on touch devices. Use the emulator’s gamepad control to show or hide them.</span></div>
+          <div class="control-group"><span class="control-label">PS5</span><span>Connect a DualSense by USB or Bluetooth, then press any button to connect it.</span></div>
+        </section>
+        <div class="player-tip"><span>↗</span><p><strong>Save your progress</strong> Use the emulator menu for save states and game saves. They are kept in this browser; download a backup from the menu if you want to move it to another device.</p></div>
+      </main>
+      <footer><a class="brand footer-brand" href="./"><span class="brand-mark">R</span><span>romio<span class="brand-dot">.</span></span></a><span>TAKE A BREAK. THEN ONE MORE LEVEL.</span><a href="README.md">ABOUT ROMIO ↗</a></footer>
+    </div>
+  </body>
+</html>

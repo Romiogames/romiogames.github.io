@@ -1,0 +1,94 @@
+:root {
+  --ink: #e9f1ff;
+  --paper: #081426;
+  --muted: #9aaac2;
+  --line: #203451;
+  --green: #72c8ff;
+  --orange: #ff9c73;
+  --deep: #060d19;
+}
+
+body {
+  background: radial-gradient(ellipse at 50% -20%, #142b4b 0, #081426 48%, #07111f 100%);
+  color: var(--ink);
+}
+.topbar { border-color: #203451; }
+.brand, footer .brand { color: #f0f5ff; }
+.brand-dot { color: #72c8ff; }
+.brand-mark { background: #72c8ff; color: #07111f; box-shadow: 0 0 20px #4bb7ff2d; }
+.top-note { color: #91a4c0; }
+.pulse { background: #72c8ff; box-shadow: 0 0 0 4px #143454; }
+.github-link { color: #c9d7ed; }
+
+.hero {
+  background: radial-gradient(ellipse at 78% 53%, #15375c 0%, #0b1b31 42%, #070f1d 82%);
+  border: 1px solid #213a5b;
+  box-shadow: 0 22px 60px #0002;
+}
+.hero:after { background-image: radial-gradient(#94ccff 0.65px, transparent 0.65px); }
+.eyebrow, .section-head .eyebrow { color: #72c8ff; }
+.hero h1 span { color: #72c8ff; }
+.hero-text { color: #a9bad2; }
+.hero-cta { background: #72c8ff; color: #06101e; box-shadow: 0 7px 24px #38a5ff25; }
+.orbit { border-color: #23436a; }
+.orbit-two { border-color: #1a3455; }
+.cartridge { background: #111f33; border-color: #385576; }
+.cart-top, .cart-bottom { color: #a9bdd7; }
+.cart-label { background: linear-gradient(180deg, #77baff 0%, #536be1 48%, #1e3b79 100%); }
+.pixel-sun { background: #ddf4ff; box-shadow: 0 0 35px #9edaff99; }
+.pixel-hill { background: #1e5274; }
+.label-title { color: #f4f9ff; text-shadow: 2px 2px #183256; }
+.hero-index { color: #748ba8; }
+
+.section-head h2 { color: #eef5ff; }
+.library-count { color: #94a7c0; }
+.library-count strong { color: #eef5ff; }
+.library-count span { color: #8a9db6; }
+.toolbar { border-color: #203451; }
+.filter { color: #91a4be; }
+.filter.active { color: #eaf3ff; border-color: #72c8ff; }
+.search input { color: #eaf3ff; }
+.search input::placeholder { color: #7f94af; }
+.search kbd { border-color: #2a4260; color: #8196b1; }
+.search > span { color: #8ca5c5; }
+
+.game-card { background: #101f34; border: 1px solid #203958; box-shadow: 0 8px 22px #00000018; }
+.game-card:hover { box-shadow: 0 16px 34px #0005; border-color: #3c6b9c; }
+.game-art { background: radial-gradient(ellipse at 50% 35%, color-mix(in srgb, var(--card-bg) 52%, #18395c), #0d1b2d 74%); }
+.game-art:after { background: linear-gradient(180deg, transparent 55%, #06101d55); }
+.game-art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: 7px 0; z-index: 1; }
+.game-art.no-cover:before { content: "NO COVER ART"; position: absolute; inset: 0; display: grid; place-items: center; color: #91a9c6; font: 9px var(--mono); letter-spacing: 1.2px; }
+.art-system { color: #e3f1ff; text-shadow: 0 1px 7px #06101ddd; }
+.play-pill { background: #72c8ff; color: #06101e; }
+.game-info h3 { color: #edf4ff; }
+.game-info p, .game-size { color: #91a4bd; }
+.game-info > div { min-width: 0; }
+.game-info p { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 230px; }
+
+.empty-icon { border-color: #2c4564; color: #72c8ff; }
+.empty-state h3 { color: #edf4ff; }
+.empty-state p { color: #9aacc4; }
+.empty-state code { background: #142842; color: #c7d9f1; }
+.empty-state a { color: #72c8ff; }
+.library-foot { border-color: #203451; color: #7489a4; }
+.save-note { border-color: #203451; background: #0c1a2d; }
+.save-icon { background: #153454; color: #72c8ff; }
+.save-note strong { color: #e9f1ff; }
+.save-note p { color: #97a9c1; }
+.save-tag { color: #72c8ff; }
+footer { border-color: #203451; color: #7f94ae; }
+footer > span, footer > a:last-child { color: #8094ad; }
+.no-results { color: #9aacc4; }
+
+.player-page { background: radial-gradient(ellipse at 50% -20%, #142b4b 0, #081426 48%, #07111f 100%); color: #e9f1ff; }
+.player-topbar { border-color: #203451; }
+.back-link { color: #a9bad2; }
+.player-heading h1 { color: #edf4ff; }
+.play-status { color: #9aacc4; }
+.play-status i { background: #72c8ff; }
+.screen-frame { background: #050a12; border: 1px solid #263f60; box-shadow: 0 18px 48px #0005; }
+.boot-mark { background: #72c8ff; color: #10120f; }
+.boot-message { color: #a9bad2; }
+.loading-dots, .player-tip > span { color: #72c8ff; }
+.player-tip { color: #9aacc4; }
+.player-tip strong { color: #e9f1ff; }
